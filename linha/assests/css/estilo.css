@@ -1,0 +1,117 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f2f2f2;
+}
+ 
+
+.topo {
+  background: #eee;
+  padding: 10px 20px;
+}
+
+h1 {
+    display: inline-block;
+    margin-right: 1000px;
+}
+ 
+.topo span {
+  color: red;
+}
+
+.menu {
+    display: inline-block;
+}
+ 
+.topohome {
+  display: inline-block;
+  text-align: left;
+  text-decoration: none;
+  background: #333;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+}
+ 
+
+.banner img {
+  width: 60%;
+  height: 300px;
+}
+ 
+
+.texto {
+  padding: 20px;
+}
+ 
+
+.cardapio {
+  padding: 20px;
+  border-top: 2px solid black;
+}
+ 
+
+ 
+.card {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  width: 100px;
+  display: inline-block;
+}
+ 
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+ 
+
+.pedido {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  border-top: 2px solid black;
+}
+ 
+.textopedido {
+    color: red;
+}
+
+
+.moto {
+  width: 100px;
+  margin-right: 20px;
+}
+ 
+.status {
+  background: black;
+  color: white;
+  padding: 10px;
+  border-radius: 20px;
+}
+ 
+.status span {
+  margin: 5px;
+}
+ 
+.ativo {
+  color: red;
+}
+ 
+
+.feedback {
+    
+  padding: 20px;
+  text-align: center;
+}
+
+.textofeedback {
+    display: inline-block;
+}
+ 
+
+.rodape {
+  background: #ddd;
+  padding: 20px;
+}
